@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kweku Castino - Personal Portfolio</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+<!-- Header Section -->
+<header>
+    <div id="menu" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#services">services</a>
+        <a href="#portfolio">portfolio</a>
+        <a href="#blog">blog</a>
+        <a href="#contact">contact</a>
+    </nav>
+
+    <div id="theme-toggler" class="fas fa-moon"></div>
+</header>
+
+<!-- Home Section -->
+<section class="home" id="home">
+    <!-- Dedicated Profile Picture Space -->
+    <div class="image">
+        <img src="images/pic1.jpeg" alt="Kweku Castino Profile Picture" onerror="this.src='https://via.placeholder.com/350x450/252C48/FFFFFF?text=Insert+Profile+Picture+Here'">
+    </div>
+
+    <div class="content">
+        <span class="hello">hello, welcome</span>
+        <h3> I'M <span>Augustine Dwumfour</span> </h3>
+        <p>A Systems & DevOps Engineer driven by building high-availability infrastructure, streamlining CI/CD workflows, and containerizing complex enterprise setups.</p>
+        
+        <a href="#about" class="btn">my profile</a>
+        <a href="CV.pdf" download="Kweku_Castino_CV.pdf" class="btn"><i class="fas fa-download"></i> download CV</a>
+        
+        <div class="socials" style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/kwekucastino" target="_blank" class="btn" style="padding: 0.8rem 1.5rem; font-size: 1.8rem;">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://linkedin.com/feed?trk=mwlite_me_notifications-primary_nav" target="_blank" class="btn" style="padding: 0.8rem 1.5rem; font-size: 1.8rem;">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <h1 class="heading"> My <span>Profile</span> </h1>
+
+    <!-- Bio Summary with Secondary Image Slot -->
+    <div style="background: var(--primary-bg-color); border-radius: .5rem; padding: 2.5rem; margin: 1.5rem; box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+        
+        <!-- Profile Picture Space inside About Section -->
+        <div style="flex: 0 0 180px; max-width: 180px; width: 100%; margin: 0 auto; text-align: center;">
+            <img src="images/pic1.jpeg" alt="Profile Headshot" style="width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 4px solid var(--main-color); box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);" onerror="this.src='https://via.placeholder.com/180x180/252C48/FFFFFF?text=Your+Photo'">
+        </div>
+
+        <div style="flex: 1 1 30rem;">
+            <h3 style="font-size: 2.5rem; color: var(--main-color); margin-bottom: 1rem;">Architecting Resilient Systems & Modern Infrastructure</h3>
+            <p style="font-size: 1.7rem; color: var(--secondary-text-color); line-height: 1.8; text-transform: none;">
+                I am a results-driven Systems & DevOps Engineer specializing in containerization, continuous deployment, and enterprise Linux administration. With deep hands-on expertise across <strong>Kubernetes, Docker, Ansible, Git, and Java/React ecosystems</strong>, I bridge the gap between software development and scalable IT operations.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="box">
+            <h3 class="title">DevOps & Systems Expertise</h3>
+            <div class="progress">
+                <h3> Linux Systems Administration <span>95%</span> </h3>
+                <div class="bar"><span style="width: 95%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> Docker & Kubernetes <span>90%</span> </h3>
+                <div class="bar"><span style="width: 90%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> CI/CD & Build Automation <span>88%</span> </h3>
+                <div class="bar"><span style="width: 88%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> Git & Code Management <span>92%</span> </h3>
+                <div class="bar"><span style="width: 92%;"></span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">Development & Automation</h3>
+            <div class="progress">
+                <h3> React & Tailwind CSS <span>82%</span> </h3>
+                <div class="bar"><span style="width: 82%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> Spring Boot & Java <span>80%</span> </h3>
+                <div class="bar"><span style="width: 80%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> Server Security & Hardening <span>88%</span> </h3>
+                <div class="bar"><span style="width: 88%;"></span></div>
+            </div>
+            <div class="progress">
+                <h3> Ansible Automation <span>85%</span> </h3>
+                <div class="bar"><span style="width: 85%;"></span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">Core Highlights</h3>
+            <div class="exp-box">
+                <h3>Infrastructure Automation</h3>
+                <p>Configuring automated deployments and system playbooks using Ansible and container runtime environments.</p>
+            </div>
+            <div class="exp-box">
+                <h3>Pipeline Orchestration</h3>
+                <p>Managing automated code builds, quality inspections, and artifact deployments across enterprise setups.</p>
+            </div>
+            <div class="exp-box">
+                <h3>System Reliability</h3>
+                <p>Ensuring high availability, system uptime, and proactive performance monitoring for critical workloads.</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">Professional Attributes</h3>
+            <div class="exp-box">
+                <h3>Analytical Problem Solver</h3>
+                <p>Adept at diagnosing complex build environment issues, network bottlenecks, and server misconfigurations.</p>
+            </div>
+            <div class="exp-box">
+                <h3>Continuous Learner</h3>
+                <p>Constantly staying current with modern Cloud Native tooling, DevOps paradigms, and full-stack trends.</p>
+            </div>
+            <div class="exp-box">
+                <h3>GitHub & Repositories</h3>
+                <p>Explore my open-source projects directly on my <a href="https://github.com/kwekucastino" target="_blank" style="color: var(--main-color); text-decoration: underline;">GitHub Profile</a>.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="download">
+        <a href="CV_2.pdf" download="Kweku_Castino_CV.pdf" class="btn"><i class="fas fa-file-pdf"></i> Download Full CV</a>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="services">
+    <h1 class="heading"> <span>my</span> services </h1>
+
+    <div class="box-container">
+        <div class="box">
+            <span class="number">1</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/1087/1087815.png" alt="Project Management">
+            <h3>Project Management</h3>
+            <p>Reliable lead for technical projects, offering remote or on-site project planning and coordination.</p>
+        </div>
+
+        <div class="box">
+            <span class="number">2</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" alt="Technical Speaking">
+            <h3>Technical Speaking</h3>
+            <p>Engaging presenter available for webinars, internal tech talks, and project demonstrations.</p>
+        </div>
+
+        <div class="box">
+            <span class="number">3</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/2343/2343603.png" alt="Communications">
+            <h3>Communications Manager</h3>
+            <p>Handles system announcements, community engagement, and formal technical documentation.</p>
+        </div>
+
+        <div class="box">
+            <span class="number">4</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png" alt="Security">
+            <h3>Account & System Security</h3>
+            <p>Focused on securing system credentials, social accounts, and infrastructure endpoints.</p>
+        </div>
+
+        <div class="box">
+            <span class="number">5</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/1005/1005141.png" alt="Web Development">
+            <h3>Web Development</h3>
+            <p>Full lifecycle design, development, and hosting setup for modern websites and web apps.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio Section -->
+<section class="portfolio" id="portfolio">
+    <h1 class="heading"> <span>my</span> portfolio </h1>
+
+    <div class="button-container">
+        <div class="btn" data-filter="all">all</div>
+        <div class="btn" data-filter="Devops">Devops</div>
+        <div class="btn" data-filter="Cloud">Cloud</div>
+        <div class="btn" data-filter="website">website</div>
+        <div class="btn" data-filter="Projects">Projects</div>
+    </div>
+
+    <div class="image-container">
+        <div class="box Devops">
+            <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?fit=crop&w=600&q=80" alt="Virtualization">
+            <div class="info"><h3>Virtualization & Infra</h3></div>
+        </div>
+        <div class="box website">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?fit=crop&w=600&q=80" alt="Optimization">
+            <div class="info"><h3>Website Optimization</h3></div>
+        </div>
+        <div class="box Projects">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?fit=crop&w=600&q=80" alt="QA Testing">
+            <div class="info"><h3>Quality Assurance</h3></div>
+        </div>
+        <div class="box Devops">
+            <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?fit=crop&w=600&q=80" alt="CI/CD">
+            <div class="info"><h3>CI/CD Automation</h3></div>
+        </div>
+        <div class="box Devops">
+            <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?fit=crop&w=600&q=80" alt="Git Workflows">
+            <div class="info"><h3>Git & GitHub Workflows</h3></div>
+        </div>
+        <div class="box website">
+            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?fit=crop&w=600&q=80" alt="UI Design">
+            <div class="info"><h3>UI/UX Responsive Web</h3></div>
+        </div>
+        <div class="box Projects">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?fit=crop&w=600&q=80" alt="Project Management">
+            <div class="info"><h3>Technical Documentation</h3></div>
+        </div>
+        <div class="box Cloud">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?fit=crop&w=600&q=80" alt="Cloud Architect">
+            <div class="info"><h3>Cloud Environments</h3></div>
+        </div>
+        <div class="box website">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?fit=crop&w=600&q=80" alt="JS Apps">
+            <div class="info"><h3>JavaScript Applications</h3></div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Section -->
+<section class="blog" id="blog">
+    <h1 class="heading"> <span>my</span> blogs </h1>
+
+    <div class="box-container">
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?fit=crop&w=600&q=80" alt="VM Setup">
+            <div class="content">
+                <h3 class="info"><i class="fas fa-user"></i> by admin <i class="fas fa-calendar"></i> Oct 10, 2024</h3>
+                <a href="#" class="title">Virtual Machine Setup Guide</a>
+                <p>A quick breakdown on configuring lightweight virtual instances for development environments.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?fit=crop&w=600&q=80" alt="Website Monitoring">
+            <div class="content">
+                <h3 class="info"><i class="fas fa-user"></i> by admin <i class="fas fa-calendar"></i> Oct 10, 2024</h3>
+                <a href="#" class="title">Website Monitoring Best Practices</a>
+                <p>Essential strategies to track server uptime and web performance effectively.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?fit=crop&w=600&q=80" alt="Git Essentials">
+            <div class="content">
+                <h3 class="info"><i class="fas fa-user"></i> by admin <i class="fas fa-calendar"></i> Oct 10, 2024</h3>
+                <a href="#" class="title">Git & GitHub Essentials</a>
+                <p>Mastering basic git operations: branches, commits, pulls, and resolving merge conflicts.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h1 class="heading"> contact <span>me</span> </h1>
+
+    <div class="box-container">
+        <div class="box">
+            <i class="fas fa-phone"></i>
+            <h3>my number</h3>
+            <p>+233 545755841</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-envelope"></i>
+            <h3>my email</h3>
+            <p>kwekucastino69@gmail.com</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>my location</h3>
+            <p>Accra, Ghana</p>
+        </div>
+    </div>
+
+    <div class="row" style="margin-top: 2rem;">
+        <form action="#" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+            <div class="inputBox">
+                <input type="text" placeholder="name" required>
+                <input type="email" placeholder="email" required>
+            </div>
+            <input type="text" placeholder="subject" required>
+            <textarea placeholder="message" cols="30" rows="10" required></textarea>
+            <button type="submit" class="btn">send message</button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<div class="footer">created by <span>Kweku Castino</span> | all rights reserved!</div>
+
+<!-- Standalone JavaScript -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const menu = document.querySelector("#menu");
+    const navbar = document.querySelector(".navbar");
+    const themeToggler = document.querySelector("#theme-toggler");
+
+    // Toggle Menu
+    menu.addEventListener("click", () => {
+        menu.classList.toggle("fa-times");
+        navbar.classList.toggle("nav-toggle");
+    });
+
+    window.addEventListener("scroll", () => {
+        menu.classList.remove("fa-times");
+        navbar.classList.remove("nav-toggle");
+    });
+
+    // Toggle Dark Mode
+    themeToggler.addEventListener("click", () => {
+        themeToggler.classList.toggle("fa-sun");
+        document.body.classList.toggle("dark-theme");
+    });
+
+    // Portfolio Filtering
+    const filterBtns = document.querySelectorAll(".portfolio .button-container .btn");
+    const portfolioBoxes = document.querySelectorAll(".portfolio .image-container .box");
+
+    filterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const filter = btn.getAttribute("data-filter");
+
+            portfolioBoxes.forEach(box => {
+                if (filter === "all" || box.classList.contains(filter)) {
+                    box.style.display = "block";
+                } else {
+                    box.style.display = "none";
+                }
+            });
+        });
+    });
+});
+</script>
+
+</body>
+</html>
