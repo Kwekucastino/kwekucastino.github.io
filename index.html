@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kweku Castino - Personal Portfolio</title>
+    <title>Kweku Castino</title>
 
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <!-- Font Awesome CDN (Includes X, Instagram, WhatsApp, GitHub, LinkedIn icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -38,18 +38,28 @@
 
     <div class="content">
         <span class="hello">hello, welcome</span>
-        <h3> I'M <span>Augustine Dwumfour</span> </h3>
+        <h3> I'M <span>AUGUSTINE DWUMFOUR</span> </h3>
         <p>A Systems & DevOps Engineer driven by building high-availability infrastructure, streamlining CI/CD workflows, and containerizing complex enterprise setups.</p>
         
         <a href="#about" class="btn">my profile</a>
         <a href="CV.pdf" download="Kweku_Castino_CV.pdf" class="btn"><i class="fas fa-download"></i> download CV</a>
         
+        <!-- Updated Social Links in Hero Banner -->
         <div class="socials" style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-            <a href="https://github.com/kwekucastino" target="_blank" class="btn" style="padding: 0.8rem 1.5rem; font-size: 1.8rem;">
+            <a href="https://github.com/kwekucastino" target="_blank" class="btn" style="padding: 0.8rem 1.2rem; font-size: 1.6rem;">
                 <i class="fab fa-github"></i> GitHub
             </a>
-            <a href="https://linkedin.com/feed?trk=mwlite_me_notifications-primary_nav" target="_blank" class="btn" style="padding: 0.8rem 1.5rem; font-size: 1.8rem;">
+            <a href="https://linkedin.com/feed?trk=p_mwlite_me_notifications-primary_nav" target="_blank" class="btn" style="padding: 0.8rem 1.2rem; font-size: 1.6rem;">
                 <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://wa.me/233545755841" target="_blank" class="btn" style="padding: 0.8rem 1.2rem; font-size: 1.6rem; border-color: #25D366;">
+                <i class="fab fa-whatsapp" style="color: #25D366;"></i> WhatsApp
+            </a>
+            <a href="https://x.com/kweku_deuces" target="_blank" class="btn" style="padding: 0.8rem 1.2rem; font-size: 1.6rem;">
+                <i class="fab fa-twitter"></i> X
+            </a>
+            <a href="https://instagram.com/gangsterwith_god" target="_blank" class="btn" style="padding: 0.8rem 1.2rem; font-size: 1.6rem; border-color: #E1306C;">
+                <i class="fab fa-instagram" style="color: #E1306C;"></i> Instagram
             </a>
         </div>
     </div>
@@ -59,10 +69,8 @@
 <section class="about" id="about">
     <h1 class="heading"> My <span>Profile</span> </h1>
 
-    <!-- Bio Summary with Secondary Image Slot -->
     <div style="background: var(--primary-bg-color); border-radius: .5rem; padding: 2.5rem; margin: 1.5rem; box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
         
-        <!-- Profile Picture Space inside About Section -->
         <div style="flex: 0 0 180px; max-width: 180px; width: 100%; margin: 0 auto; text-align: center;">
             <img src="images/pic1.jpeg" alt="Profile Headshot" style="width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 4px solid var(--main-color); box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);" onerror="this.src='https://via.placeholder.com/180x180/252C48/FFFFFF?text=Your+Photo'">
         </div>
@@ -150,7 +158,7 @@
     </div>
 
     <div class="download">
-        <a href="CV_2.pdf" download="Kweku_Castino_CV.pdf" class="btn"><i class="fas fa-file-pdf"></i> Download Full CV</a>
+        <a href="CV.pdf" download="Kweku_Castino_CV.pdf" class="btn"><i class="fas fa-file-pdf"></i> Download Full CV</a>
     </div>
 </section>
 
@@ -309,6 +317,25 @@
         </div>
     </div>
 
+    <!-- Additional Social Media Cards in Contact Section -->
+    <div class="box-container" style="margin-top: 2rem;">
+        <div class="box">
+            <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+            <h3>WhatsApp</h3>
+            <p><a href="https://wa.me/233545755841" target="_blank" style="color: var(--main-color);">Chat on WhatsApp</a></p>
+        </div>
+        <div class="box">
+            <i class="fab fa-twitter"></i>
+            <h3>X (Twitter)</h3>
+            <p><a href="https://x.com/kweku_deuces" target="_blank" style="color: var(--main-color);">@kweku_deuces</a></p>
+        </div>
+        <div class="box">
+            <i class="fab fa-instagram" style="color: #E1306C;"></i>
+            <h3>Instagram</h3>
+            <p><a href="https://instagram.com/gangsterwith_god" target="_blank" style="color: var(--main-color);">@gangsterwith_god</a></p>
+        </div>
+    </div>
+
     <div class="row" style="margin-top: 2rem;">
         <form action="#" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
             <div class="inputBox">
@@ -332,7 +359,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const navbar = document.querySelector(".navbar");
     const themeToggler = document.querySelector("#theme-toggler");
 
-    // Toggle Menu
     menu.addEventListener("click", () => {
         menu.classList.toggle("fa-times");
         navbar.classList.toggle("nav-toggle");
@@ -343,13 +369,11 @@ document.addEventListener("DOMContentLoaded", () => {
         navbar.classList.remove("nav-toggle");
     });
 
-    // Toggle Dark Mode
     themeToggler.addEventListener("click", () => {
         themeToggler.classList.toggle("fa-sun");
         document.body.classList.toggle("dark-theme");
     });
 
-    // Portfolio Filtering
     const filterBtns = document.querySelectorAll(".portfolio .button-container .btn");
     const portfolioBoxes = document.querySelectorAll(".portfolio .image-container .box");
 
